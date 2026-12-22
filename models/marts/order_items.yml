@@ -105,6 +105,7 @@ metrics:
     label: Cumulative Revenue (All Time)
     type: cumulative
     input_metric: revenue
+    period_agg: last
 
 saved_queries:
   - name: revenue_metrics
